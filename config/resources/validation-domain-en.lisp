@@ -7,6 +7,8 @@
   :class (s-prefix "sh:ValidationReport")
   :properties `((:conforms :boolean ,(s-prefix "sh:conforms"))
                 (:created :datetime ,(s-prefix "dct:created")))
+  :has-one `((session :via ,(s-prefix "ext:validatedResource")
+                      :as "session"))
   :has-many `((validationresult :via ,(s-prefix "sh:result")
                                 :as "validationresults"))
   :resource-base (s-url "http://data.lblod.info/id/reports/")
