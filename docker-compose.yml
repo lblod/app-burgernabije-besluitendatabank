@@ -275,7 +275,7 @@ services:
   # Search facility for mu-semtech, powered by ElasticSearch
   # https://github.com/mu-semtech/mu-search
   search:
-    image: semtech/mu-search:0.12.0
+    image: semtech/mu-search:0.12.2
     volumes:
       - ./config/search:/config
     restart: always
